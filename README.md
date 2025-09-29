@@ -36,7 +36,7 @@ No projeto foi disponibilizada uma API de Clientes com os metodos abaixo realiza
 4. PUT clientes /{ID}: A tela "Detalhes do cliente" possibilita a edição do cliente selecionado
 5. DELETE clientes /{ID}: A tela "Detalhes do cliente" possibilita a exclusão do cliente selecionado.
 6. POST clientes/{ID}/depositar: A tela "Detalhes do cliente" possibilita a adição de qualquer valor ao saldo.
-7. POST   clientes/{ID}/sacar A tela "Detalhes do cliente" possibilita a subtração de qualquer valor ao saldo.
+7. POST   clientes/{ID}/sacar: A tela "Detalhes do cliente" possibilita a subtração de qualquer valor ao saldo.
 
 ## Não iniciadas
 
