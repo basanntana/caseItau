@@ -1,0 +1,418 @@
+.container {
+  width: 1200px; /* largura maior para formato retangular */
+  max-width: 90vw;
+  margin: 40px auto;
+  padding: 48px 56px 38px 56px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  border-radius: 24px;
+  box-shadow: 0 6px 24px rgba(1, 45, 81, 0.13);
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #232323;
+  position: relative;
+}
+
+.logo-itau {
+  display: block;
+  margin: 0 auto 24px auto;
+  width: 72px;
+  height: auto;
+}
+.titulo {
+  text-align: center;
+  font-size: 2.3rem;
+  font-weight: 700;
+  margin-bottom: 24px;
+  letter-spacing: 0.01em;
+  color: #ff6900;
+}
+
+.input-group input,
+.input-group select,
+.campo {
+  width: 100%;
+  padding: 14px 12px;
+  border-radius: 8px;
+  border: none;
+  border-bottom: 2px solid #ececec; /* Linha inferior clara */
+  background: #fff;
+  font-size: 1rem;
+  box-shadow: none;
+  outline: none;
+  margin-bottom: 18px;
+  transition: border-color 0.2s;
+}
+
+.input-group input:focus,
+.input-group select:focus,
+.campo:focus {
+  border-bottom: 2px solid #fb7100; /* Acentua cor laranja do Itaú no foco */
+}
+
+.linha-btn {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 14px;
+  gap: 12px;
+}
+
+.btn-azul:active {
+  background: #003366; /* Azul mais escuro */
+  color: #e0e0e0; /* Texto cinza claro (opcional) */
+}
+
+.btn-azul {
+  background: #00143c;
+  color: #ffffff;
+  border: none;
+  border-radius: 24px;
+  font-size: 1rem;
+  padding: 12px 40px;
+  font-weight: 600;
+  cursor: pointer;
+  min-width: 110px;
+  transition: all 0.2s;
+}
+
+.btn-laranja:active {
+  background: #ff8500; /* Laranja mais profundo */
+  color: #fffbe0; /* Texto amarelado (opcional) */
+}
+
+.btn-laranja {
+  background: #ff6900;
+  border: 1.5px solid #ff6900;
+  color: #fff;
+  border-radius: 24px;
+  font-size: 1rem;
+  padding: 12px 40px;
+  font-weight: 600;
+  cursor: pointer;
+  min-width: 110px;
+  transition: all 0.2s;
+}
+
+.btn-outline:hover {
+  background: #ff6900;
+  color: #ffffff;
+}
+
+.status-area {
+  background: #f5f7fa;
+  border-radius: 18px;
+  padding: 10px 16px;
+  margin-top: 26px;
+  display: flex;
+  align-items: center;
+  font-size: 1.05rem;
+  color: #ff6900;
+}
+
+.radio {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  border: 2px solid #cfcfcf;
+  background: #ffffff;
+  margin-right: 8px;
+}
+
+.ok {
+  margin-right: 7px;
+  color: #232323;
+}
+
+.erro {
+  color: #004682;
+  cursor: pointer;
+}
+
+.table-clientes {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 1.04rem;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: none;
+}
+
+.table-clientes th,
+.table-clientes td {
+  padding: 14px 18px;
+  border: none;
+  color: #2c2c2c;
+  background: #fff;
+  text-align: left;
+}
+.table-clientes th {
+  background: #ffedcc;
+  color: #ff6900;
+  font-weight: 600;
+}
+.table-clientes td {
+  color: #2c2c2c;
+}
+
+.detalhes-box {
+  width: 100%;
+  background: #fcfcfc;
+  border-radius: 16px;
+  padding: 20px 14px;
+  box-shadow: 0 2px 8px rgba(1, 45, 81, 0.08);
+}
+
+.historico-titulo {
+  color: #004682;
+  font-size: 1.1rem;
+  margin: 0 0 8px 0;
+}
+.historico-lista {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 16px;
+}
+.historico-lista li {
+  font-size: 0.94rem;
+  margin-bottom: 3px;
+}
+
+.btn-centralizado {
+  display: block;
+  margin: 0 auto;
+}
+
+.background-gradient {
+  min-height: 100vh;
+  width: 100%;
+  background: linear-gradient(180deg, #e8eef9 0%, #ffffff 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  width: 1200px; /* largura maior para formato retangular */
+  max-width: 90vw;
+  margin: 40px auto;
+  padding: 48px 56px 38px 56px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  border-radius: 24px;
+  box-shadow: 0 6px 24px rgba(1, 45, 81, 0.13);
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #232323;
+  position: relative;
+}
+
+.logo-itau {
+  display: block;
+  margin: 0 auto 22px auto;
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+}
+
+.titulo {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: #ff6900;
+}
+
+.table-clientes {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin-bottom: 24px;
+  font-size: 1.08rem;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: none;
+}
+
+.table-clientes th,
+.table-clientes td {
+  background: #ffedcc;
+  color: #ff6900;
+  font-weight: 600;
+  padding: 10px 12px;
+  border: none;
+}
+
+.table-clientes td {
+  padding: 14px 28px;
+  border: none;
+  color: #2c2c2c;
+  background: #fff;
+}
+
+.table-clientes tr {
+  transition: background 0.18s;
+}
+.table-clientes tbody tr:hover {
+  background: #faf3ee;
+}
+
+.btn-azul {
+  background: #00143c;
+  color: #ffffff;
+  border: none;
+  border-radius: 24px;
+  font-size: 1rem;
+  padding: 13px 40px;
+  font-weight: 600;
+  cursor: pointer;
+  min-width: 110px;
+  transition: 0.2s;
+  margin-top: 8px;
+}
+
+.btn-azul:active {
+  background: #003366;
+  color: #e0e0e0;
+}
+
+/* Modal */
+.modal {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  z-index: 100;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.modal-content {
+  background: #fff;
+  border-radius: 10px;
+  padding: 28px 24px 18px 24px;
+  text-align: center;
+  box-shadow: 0 6px 32px rgba(0, 0, 0, 0.18);
+  min-width: 320px;
+  max-width: 90vw;
+  position: relative;
+  animation: modalFadeIn 0.25s;
+}
+
+@keyframes modalFadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.close {
+  position: absolute;
+  top: 14px;
+  right: 20px;
+  font-size: 24px;
+  font-weight: bold;
+  color: #888;
+  cursor: pointer;
+}
+
+.close:hover {
+  color: #ff6900;
+}
+
+.btn-modal {
+  background: #ff6900;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 9px 28px;
+  margin-top: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px #e2e2e2;
+  transition: 0.19s;
+}
+
+.btn-modal:hover {
+  background: #e86700;
+}
+
+.status-area {
+  color: #e86700;
+  margin-top: 16px;
+  font-weight: 500;
+}
+
+.linha-btn {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.linha-btn {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+}
+
+.linha-btn {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+}
+
+.linha-btn {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+}
+
+.linha-btn > .campo {
+  flex: 2 1 0; /* O input ocupa o dobro do espaço de cada botão */
+  min-width: 90px; /* Garante que a label não será cortada */
+  height: 48px;
+  font-size: 1rem;
+  padding: 0 12px;
+  display: flex;
+  align-items: center;
+}
+
+.linha-btn > .btn-laranja {
+  flex: 1 1 0; /* Cada botão ocupa espaço igual entre si, mas menor que o input */
+  min-width: 0;
+  height: 48px;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+/* Ajusta mínimos para harmonia */
+.table-clientes th:nth-child(1),
+.table-clientes td:nth-child(1) {
+  min-width: 140px;
+}
+
+.table-clientes th:nth-child(2),
+.table-clientes td:nth-child(2) {
+  min-width: 180px;
+}
+
+.table-clientes th:nth-child(3),
+.table-clientes td:nth-child(3) {
+  min-width: 120px;
+}
